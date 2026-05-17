@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdallah | Front-End Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- استدعاء أيقونات FontAwesome للمظهر الاحترافي -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- القائمة العلوية -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Abdallah<span>.dev</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+        </nav>
+    </header>
+
+    <!-- المقدمة -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h3>Hi, I'm</h3>
+            <h1>Abdallah</h1>
+            <h2>Front-End Developer</h2>
+            <p>I transform complex ideas into smooth, interactive, and responsive web experiences. Specializing in building clean, scalable, and user-friendly interfaces.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Let's Talk</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- المهارات -->
+    <section id="skills" class="skills-section">
+        <h2 class="section-title">My Tech Stack</h2>
+        <div class="skills-grid">
+            <div class="skill-card"><i class="fab fa-html5"></i> <span>HTML5</span></div>
+            <div class="skill-card"><i class="fab fa-css3-alt"></i> <span>CSS3</span></div>
+            <div class="skill-card"><i class="fab fa-js-square"></i> <span>JavaScript</span></div>
+            <div class="skill-card"><i class="fab fa-react"></i> <span>React.js</span></div>
+            <div class="skill-card"><i class="fab fa-git-alt"></i> <span>Git & GitHub</span></div>
+            <div class="skill-card"><i class="fas fa-code"></i> <span>Tailwind CSS</span></div>
+        </div>
+    </section>
+
+    <!-- المشاريع -->
+    <section id="projects" class="projects-section">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>ShopSphere</h3>
+                    <p>A modern E-commerce platform with full shopping cart functionality, product filtering, and dynamic API integration.</p>
+                    <div class="tags">
+                        <span>React.js</span>
+                        <span>Redux Toolkit</span>
+                        <span>Tailwind</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>CryptoTrack</h3>
+                    <p>Real-time cryptocurrency dashboard tracking market prices with interactive charts, history analytics, and dark mode.</p>
+                    <div class="tags">
+                        <span>React.js</span>
+                        <span>Chart.js</span>
+                        <span>Context API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Taskify</h3>
+                    <p>An advanced task management app featuring drag-and-drop functionality and local storage persistence.</p>
+                    <div class="tags">
+                        <span>Vanilla JS</span>
+                        <span>HTML5 Drag & Drop</span>
+                        <span>Sass</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- التواصل -->
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Let's build something amazing together!</p>
+        <div class="contact-socials">
+            <a href="mailto:abdallah.dev@email.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Abdallah. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
